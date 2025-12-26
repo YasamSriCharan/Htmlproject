@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artisan Dashboard | Tribal Artisanal Treasures</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f3efe8;
+      color: #333;
+      background-image: url('1534340_751.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    nav {
+      background-color: #f4e1c1;
+      padding: 12px 25px;
+      border-radius: 10px;
+      margin: 0px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      animation: slideDown 0.7s ease;
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-20px);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 50px;
+      width: 50px;
+      margin-right: 10px;
+      border-radius: 50%;
+    }
+
+    .logo h2 {
+      color: #4b2e05;
+      margin: 0;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      color: brown;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: darkred;
+      transform: scale(1.05);
+    }
+
+    .dashboard {
+      width: 90%;
+      margin: 40px auto;
+    }
+
+    .dashboard h1 {
+      text-align: center;
+      color: #5c4033;
+      margin-bottom: 20px;
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .box {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      animation: fadeUp 1.1s ease;
+      text-align: center;
+      transition: 0.3s ease;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .box:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .box i {
+      font-size: 40px;
+      color: brown;
+      margin-bottom: 15px;
+    }
+
+    .box button {
+      background-color: brown;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 6px;
+      margin-top: 15px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .box button:hover {
+      background-color: darkred;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      background-color: #5c4033;
+      color: white;
+    }
+    title h1
+    {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="Tribal_Artisanal_Treasures.png" alt="Logo">
+      <h2>Tribal Artisanal Treasures</h2>
+    </div>
+    <div class="title">
+      <h1 style="color: #4b2e05; margin: 0;">Artisan Dashboard</h1>
+    </div>
+    <div class="nav-links">
+      <a href="tribalmainpage.html">Home</a>
+      <a href="tribalupload.html">Upload Craft</a>
+      <a href="tribalorders.html">Orders</a>
+      <a href="tribalearnings.html">Earnings</a>
+      <a href="tribaleditprofile.html">Profile</a>
+    </div>
+  </nav>
+
+  <div class="dashboard">
+    <h1>Welcome, Artisan!</h1>
+
+    <div class="dashboard-grid">
+
+      <div class="box" id="upload">
+        <i class="fas fa-upload"></i>
+        <h2>Upload New Craft</h2>
+        <p>Add photos, set the price, write your story and publish your craft to the marketplace.</p>
+        <a href="tribalupload.html"><button>Upload Now</button></a>
+      </div>
+
+      <div class="box" id="orders">
+        <i class="fas fa-box"></i>
+        <h2>Manage Orders</h2>
+        <p>View latest orders, update order status, and track delivery shipments.</p>
+       <a href="tribalorders.html"><button>View Orders</button></a>
+      </div>
+
+      <div class="box" id="earnings">
+        <i class="fas fa-wallet"></i>
+        <h2>Your Earnings</h2>
+        <p>Check your total revenue, weekly income, payouts, and financial growth.</p>
+        <a href="tribalearnings.html"><button>View Earnings</button></a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-chart-line"></i>
+        <h2>Sales Analytics</h2>
+        <p>See which crafts sell the most, traffic insights, and performance reports.</p>
+        <a href="tribalanalytics.html"><button>Open Analytics</button></a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-user-edit"></i>
+        <h2>Edit Profile</h2>
+        <p>Update your artisan bio, profile photo, contact details, and portfolio.</p>
+        <a href="tribaleditprofile.html"><button>Edit Profile</button></a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-comments"></i>
+        <h2>Messages</h2>
+        <p>Chat with buyers, respond to inquiries, and manage customer support.</p>
+        <a href="tribalmessages.html"><button>Open Messages</button></a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-bell"></i>
+        <h2>Notifications</h2>
+        <p>Stay updated with new orders, payouts, product approvals, and alerts.</p>
+        <a href="tribalnotifications.html"><button>View Notifications</button></a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-headset"></i>
+        <h2>Help & Support</h2>
+        <p>Get assistance, FAQs, artisan guidelines & contact support team.</p>
+        <a href="tribalhelp.html"><button>Get Help</button></a>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Tribal Artisanal Treasures | Empowering Tribal Creators Worldwide
+  </footer>
+
+</body>
+
+</html> 

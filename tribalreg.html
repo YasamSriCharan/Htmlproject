@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribal Artisanal Treasures | Register</title>
+    <style>
+        
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background-image: url('4328287_1085.jpg'); 
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; 
+            opacity: 0.95; 
+            animation: fadeInBody 1.2s ease-in-out;
+        }
+
+        @keyframes fadeInBody {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .main-container {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+            animation: fadeUp 1.4s ease;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .box {
+            width: 37%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login {
+            width: 350px;
+            height: 90vh;
+            background: moccasin;
+            border-radius: 7%;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            padding: 30px;
+            animation: slideIn 1.2s ease;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .logo {
+            display: flex;
+            justify-content: left;
+            width: 100%;
+            height: 60px;
+            animation: floatLogo 3s ease-in-out infinite;
+        }
+
+        @keyframes floatLogo {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .login h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: maroon;
+            animation: fadeUp 1.4s ease;
+        }
+
+        .login label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            color: maroon;
+            animation: fadeUp 1.4s ease;
+        }
+
+        .login input[type="text"],
+        .login input[type="password"],
+        .login input[type="email"] {
+            width: 350px;
+            padding: 5px;
+            margin-bottom: 15px;
+            border: 1px solid lightgrey;
+            border-radius: 4px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .login input:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 5px rgba(139, 0, 0, 0.3);
+        }
+
+        .button {
+            display: flex;
+            justify-content: center;
+        }
+
+        button {
+            background-color: maroon;
+            color: bisque;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 17px;
+            width: 300px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            animation: fadeUp 1.6s ease;
+        }
+
+        button:hover {
+            background-color: darkred;
+            transform: scale(1.05);
+        }
+
+        .aboutus {
+            display: flex;
+            justify-content: center;
+            animation: fadeUp 1.8s ease;
+        }
+
+        .aboutus a {
+            text-decoration: none;
+            font-size: 14px;
+            color: blueviolet;
+            transition: color 0.3s ease;
+        }
+
+        .aboutus a:hover {
+            color: darkmagenta;
+        }
+
+        img {
+            animation: fadeInImage 2s ease-in-out;
+        }
+
+        @keyframes fadeInImage {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        image
+        {
+            animation: fadeInImage 2s ease-in-out;
+            width: 95%;
+            height: 99.1vh;
+        }
+    </style>
+</head>
+<body>
+    <form action="tribal.html">
+    <div class="main-container">
+        <div class="image"></div>
+        <img src="openart-image_3VT3r113_1762665426085_raw (1).jpg" alt="not found">
+        <div class="box">
+            <div class="login">
+                <div class="logo">
+                    <img src="Tribal_Artisanal_Treasures.png" alt="not found">
+                </div>
+                <h2 style="font-size: 27px;"><b>Tribal Artisanal Treasures<sup style="font-size: 13px;"><b>TM</b></sup></b></h2>
+                <h2>Register</h2>
+                <label for="text">Enter Name</label>
+                <input type="text" placeholder="Josh" required><br>
+                <label for="text">Enter Username</label>
+                <input type="text" placeholder="Hi@123" required><br>
+                <label for="text">Enter Password</label>
+                <input type="password" placeholder="********" required><br>
+                <label for="text">Confirm Password</label>
+                <input type="text" placeholder="********" required><br>
+                <label for="text">Enter Email ID</label>
+                <input type="email" placeholder="thisisjosh@gmail.com" required><br>
+                
+                <input type="checkbox" id="remember">
+                <label for="remember" style="display:inline;">Remember Me</label><br><br><br>
+                 
+                <div class="button">
+                    <a href="tribal.html" style="text-decoration: none;">
+                        <button>Register</button>
+                    </a>
+                </div><br><br>
+
+                <div class="aboutus">
+                    <footer>
+                        <a href="tribalaboutus.html">More About Us</a>&nbsp;&nbsp;&nbsp;|
+                        <a href="tribalpolicy.html">&nbsp;&nbsp;&nbsp;Our Privacy Policy</a>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

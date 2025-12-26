@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tribal Artisanal Treasures</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f3efe8;
+      color: #333;
+      background-image: url('1534340_751.jpg'); 
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed; 
+      opacity: 0.95;
+      animation: fadeInBody 1.2s ease-in-out;
+    }
+
+    @keyframes fadeInBody {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    nav {
+      background-color: #f4e1c1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      opacity: 0.95;
+      animation: slideDown 0.8s ease;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .logo-section {
+      display: flex;
+      align-items: center;
+      animation: floatLogo 3s ease-in-out infinite;
+    }
+
+    .logo-section img {
+      border-radius: 50%;
+      height: 50px;
+      width: 50px;
+      margin-right: 10px;
+    }
+
+    .logo-section h2 {
+      margin: 0;
+      color: #4b2e05;
+      font-size: 20px;
+    }
+
+    .navbar-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar-links a {
+      text-decoration: none;
+      color: brown;
+      font-weight: bold;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .navbar-links a:hover {
+      color: darkred;
+      transform: scale(1.05);
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .search-bar input {
+      background-color: brown;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      color: white;
+    }
+
+    #about {
+      background-color: bisque;
+      margin: 40px auto;
+      padding: 20px;
+      width: 85%;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      opacity: 0.9;
+      animation: fadeUp 1.2s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    #about p {
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 85%;
+      margin: 50px auto;
+      text-align: center;
+      animation: fadeUp 1.4s ease;
+    }
+
+    .container h1 {
+      color: #5c4033;
+    }
+
+    .description {
+      font-style: italic;
+      margin-bottom: 30px;
+    }
+
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 8px;
+      width: 220px;
+      padding: 12px;
+      text-align: center;
+      opacity: 0.9;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      transform: translateY(0);
+      transition: all 0.3s ease; /* ✅ Added this line */
+    }
+
+   .product:hover {
+     transform: translateY(-8px) scale(1.03);
+     box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }   
+
+
+    .product img {
+      width: 100%;
+      height: 150px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .price {
+      color: brown;
+      font-weight: bold;
+    }
+
+    .product button {
+      background-color: brown;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 75px;
+      transition: transform 0.2s ease;
+    }
+
+    .product button:hover {
+      background-color: darkred;
+      transform: scale(1.05);
+    }
+
+    .more-button {
+      margin-top: 25px;
+      background-color: #5c4033;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      cursor: pointer;
+      animation: fadeUp 1.4s ease;
+      transition: transform 0.2s ease;
+    }
+
+    .more-button:hover {
+      background-color: darkred;
+      transform: scale(1.05);
+    }
+
+    #Artists {
+      width: 85%;
+      margin: 60px auto;
+      text-align: center;
+      animation: fadeUp 1.4s ease;
+    }
+
+    #Artists h1 {
+      color: #5c4033;
+    }
+
+    .subtitle {
+      margin-bottom: 20px;
+    }
+
+    .artist-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      width: 220px;
+      padding: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      opacity: 0.9;
+      animation: fadeUp 1.2s ease;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .card button {
+      background-color: brown;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: transform 0.2s ease;
+    }
+
+    .card button:hover {
+      background-color: darkred;
+      transform: scale(1.05);
+    }
+
+    .progress-section {
+      width: 85%;
+      margin: 60px auto;
+      text-align: center;
+      animation: fadeUp 1.4s ease;
+    }
+
+    .progress-section h2 {
+      color: #5c4033;
+    }
+
+    .progress-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .progress-card {
+      background-color: white;
+      width: 220px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      opacity: 0.9;
+      animation: fadeUp 1.4s ease;
+      transition: transform 0.3s ease;
+    }
+
+    .progress-card:hover {
+      transform: scale(1.05);
+    }
+
+    .progress-card i {
+      color: brown;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .progress-card h3 {
+      margin: 10px 0 5px;
+      color: #5c4033;
+    }
+
+    footer {
+      background-color: #5c4033;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      margin-top: 60px;
+      animation: fadeUp 1.4s ease;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="logo-section">
+      <img src="Tribal_Artisanal_Treasures.png" alt="Logo" />
+      <h2>Tribal Artisanal Treasures</h2>
+    </div>
+
+    <div class="navbar-links">
+      <a href="#about">Home</a>
+      <a href="#Shop">Shop</a>
+      <a href="#Artists">Artists</a>
+      <a href="#ourprogress">Our Progress</a>
+      <a href="tribalaboutus.html">About Us</a>
+      <a href="tribalpolicy.html">Privacy Policy</a>
+    </div>
+
+    <div class="search-bar">
+      <i class="fas fa-search"></i>
+      <label for="search">Search</label>
+      <input type="text" placeholder="search..."/>
+    </div>
+  </nav>
+
+  <div id="about">
+    <b>
+      <p>
+        Welcome to <span style="color:brown;">Tribal Artisanal Treasures</span>,
+        your gateway to the world of traditional tribal artistry.
+      </p>
+      <p>
+        This isn't just a marketplace — it's a mission to champion the skilled
+        hands and ancient traditions of tribal artisans, providing them with a
+        global stage to showcase their unique handcrafted items.
+      </p>
+      <p><strong>What You'll Discover</strong></p>
+      <p>
+        <b>Authentic Heritage:</b> Every item tells a story — carrying the
+        legacy and techniques passed down through generations. From textiles and
+        jewelry to carved woodwork, each piece is a living history.
+      </p>
+      <p>
+        <b>Direct Impact:</b> Your purchase directly supports artisans and their
+        communities, ensuring financial stability and cultural preservation.
+      </p>
+      <p>
+        <b>Global Reach, Local Soul:</b> Whether you're a local buyer or a
+        business seeking ethically sourced inventory, we connect you directly
+        with these creators.
+      </p>
+      <p><b>Explore the crafts. Know the story. Make a difference.</b></p>
+    </b>
+  </div>
+
+  <div class="container" id="Shop">
+    <h1>Art For Sale</h1>
+    <p class="description">
+      Each piece tells a story of tradition, skill, and cultural pride
+    </p>
+
+    <div class="products">
+      <div class="product">
+        <img src="procleaincup.jpg" alt="Porcelain Cup" />
+        <h3>Porcelain Cup</h3>
+        <p class="price">₹99</p>
+        <a href="tribaladdtocart.html"><button>Buy</button></a>
+      </div>
+      <div class="product">
+        <img src="porcleainbowl.png" alt="Porcelain Bowl" />
+        <h3>Porcelain Bowl</h3>
+        <p class="price">₹199</p>
+        <a href="tribaladdtocart.html"><button>Buy</button></a>
+      </div>
+      <div class="product">
+        <img src="vase.webp" alt="Porcelain Vase" />
+        <h3>Porcelain Vase</h3>
+        <p class="price">₹799</p>
+        <a href="tribaladdtocart.html"><button>Buy</button></a>
+      </div>
+    </div>
+    <a href="tribalbrowsecrafts.html"><button class="more-button">MORE PRODUCTS</button></a>
+  </div>
+
+  <div id="Artists">
+    <h1>Meet Our Artisans</h1>
+    <p class="subtitle">
+      Skilled craftspeople keeping ancient traditions alive through their dedication and artistry
+    </p>
+
+    <div class="artist-cards">
+      <div class="card">
+        <h2>Adiva</h2>
+        <img src="anjali.jpg" alt="Anjali" style="height: 200px;"/>
+        <p>Handcrafted beaded jewelry inspired by authentic tribal heritage</p>
+        <button>View Profile</button>
+      </div>
+
+      <div class="card">
+        <h2>Hirabai</h2>
+        <img src="sunita.jpg" alt="Sunitha" style="height: 200px;"/>
+        <p>Master weaver with 30 years of experience in traditional patterns</p>
+        <button>View Profile</button>
+      </div>
+
+      <div class="card">
+        <h2>Bindiya</h2>
+        <img src="geeta.jpeg" alt="Geeta" style="height: 200px;"/>
+        <p>Creating authentic earthenware using ancestral techniques</p>
+        <button>View Profile</button>
+      </div>
+
+      <div class="card">
+        <h2>Birsu</h2>
+        <img src="suresh.jpg" alt="Suresh" style="height: 200px;" />
+        <p>Preserving sacred tribal art through intricate wooden sculptures</p>
+        <button>View Profile</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="progress-section" id="ourprogress">
+    <h2>Our Progress</h2>
+    <p>
+      Together, we're creating sustainable livelihoods while preserving
+      invaluable cultural traditions.
+    </p>
+
+    <div class="progress-grid">
+      <div class="progress-card">
+        <i class="fas fa-users"></i>
+        <h3>500+ Artisan Partners</h3>
+        <p>Supporting tribal communities</p>
+      </div>
+      <div class="progress-card">
+        <i class="fas fa-box-open"></i>
+        <h3>15,000+ Products Sold</h3>
+        <p>Preserving cultural heritage</p>
+      </div>
+      <div class="progress-card">
+        <i class="fas fa-globe"></i>
+        <h3>50+ Countries Reached</h3>
+        <p>Global impact, local roots</p>
+      </div>
+      <div class="progress-card">
+        <i class="fas fa-chart-line"></i>
+        <h3>250% Income Growth</h3>
+        <p>For artisan families</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Tribal Artisanal Treasures | Connecting Tradition with the World
+  </footer>
+</body>
+</html>

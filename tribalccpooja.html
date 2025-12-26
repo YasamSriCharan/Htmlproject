@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat | Pooja Patel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('1534340_751.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      animation: fadeIn 1.2s ease-in-out;
+      color: #333;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    nav {
+      background-color: #f4e1c1;
+      padding: 12px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 45px;
+      width: 45px;
+      margin-right: 10px;
+      border-radius: 50%;
+    }
+
+    .logo h2 {
+      margin: 0;
+      color: #4b2e05;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      color: brown;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 700px;
+      margin: 40px auto;
+      background: rgba(255,255,255,0.9);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #5c4033;
+      margin-bottom: 10px;
+    }
+
+    .status {
+      text-align: center;
+      font-weight: bold;
+      color: green;
+      margin-bottom: 15px;
+    }
+
+    .chat-box {
+      height: 300px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      overflow-y: auto;
+      background-color: #fff7ef;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+
+    .msg {
+      margin-bottom: 10px;
+      padding: 8px 10px;
+      border-radius: 6px;
+      max-width: 75%;
+      font-size: 14px;
+    }
+
+    .customer {
+      background-color: #f4e1c1;
+    }
+
+    .consultant {
+      background-color: brown;
+      color: white;
+      margin-left: auto;
+    }
+
+    .resolved-msg {
+      text-align: center;
+      color: #4b2e05;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .input-area {
+      display: flex;
+      opacity: 0.6;
+    }
+
+    .input-area input {
+      flex: 1;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #c8b6a6;
+      background-color: #fff;
+    }
+
+    .input-area button {
+      margin-left: 8px;
+      padding: 8px 16px;
+      background-color: brown;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 140px;
+      padding: 15px;
+      text-align: center;
+      background-color: #5c4033;
+      color: white;         
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="Tribal_Artisanal_Treasures.png">
+      <h2>Tribal Artisanal Treasures</h2>
+    </div>
+    <div class="nav-links">
+      <a href="tribalcc.html">Consultant</a>
+      <a href="tribalccpooja.html">Chat</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Chat with Pooja Patel</h1>
+    <div class="status">Resolved</div>
+
+    <div class="chat-box">
+      <div class="msg customer">Hi, my payment was deducted twice.</div>
+      <div class="msg consultant">Hello Pooja, I’ve checked your payment details.</div>
+      <div class="msg consultant">The extra amount has been refunded successfully.</div>
+      <div class="msg customer">Thank you for resolving the issue.</div>
+      <div class="msg consultant">You’re welcome! Please reach out if you need further help.</div>
+    </div>
+
+    <div class="resolved-msg">This chat has been closed</div>
+
+    <div class="input-area">
+      <input type="text" placeholder="Chat closed" disabled>
+      <button disabled>Send</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Tribal Artisanal Treasures | Consultant Chat
+  </footer>
+
+</body>
+</html>

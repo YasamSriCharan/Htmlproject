@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Your Role | Tribal Artisanal Treasures</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f3efe8;
+            color: #222;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-image: url('4328287_1085.jpg'); 
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; 
+        }
+
+        img {
+            width: 60px;
+            height: 60px;
+        }
+
+        nav {
+            background-color: #5c4033;
+            color: #c19a6b;
+            padding: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+            opacity: 0.98;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            margin-left: 20px;
+            font-size: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #f3d9b1;
+        }
+
+        .main-box {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        .role-box {
+            background-color: rgba(255, 228, 181, 0.95);
+            width: 85%;
+            max-width: 400px;
+            padding: 35px 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+            transform: translateY(0);
+            transition: transform 0.4s ease;
+        }
+
+        .role-box:hover {
+            transform: translateY(-4px);
+        }
+
+        h1 {
+            color: #5c4033;
+            margin-bottom: 25px;
+        }
+
+        .role-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 80%;
+            margin: 12px auto;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            transform: translateY(0);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .role-btn:hover {
+            transform: translateY(-6px) scale(1.05);
+            box-shadow: 0 10px 18px rgba(0,0,0,0.2);
+            opacity: 0.95;
+        }
+
+        .artisan { background-color: #8b4513; }
+        .customer { background-color: #4682b4; }
+        .consultant { background-color: #2e8b57; }
+        .admin { background-color: #b22222; }
+
+        .role-btn i {
+            font-size: 18px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #5c4033;
+            color: white;
+            padding: 10px;
+            font-size: 14px;
+            box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="img">
+            <img src="Tribal_Artisanal_Treasures.png" alt="Logo not found">
+        </div>
+        <div class="logo">Tribal Artisanal Treasures</div>
+        <div class="nav-links">
+            <a href="tribalmainpage.html">Home</a>
+            <a href="tribalbrowsecrafts.html">Shop</a>
+            <a href="tribalaboutus.html">About</a>
+            <a href="tribalpolicy.html">Privacy</a>
+            <a href="tribalcustomerhelp.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="main-box">
+        <div class="role-box">
+            <h1>Select Your Role</h1>
+            <a href="tribalartisans.html" class="role-btn artisan">
+                <i class="fa-solid fa-paintbrush"></i> Artisan
+            </a>
+
+            <a href="tribalcustomer.html" class="role-btn customer">
+                <i class="fa-solid fa-user"></i> Customer
+            </a>
+
+            <a href="tribalcc.html" class="role-btn consultant">
+                <i class="fa-solid fa-comments"></i> Customer Consultant
+            </a>
+
+            <a href="tribaladminpage.html" class="role-btn admin">
+                <i class="fa-solid fa-user-shield"></i> Admin
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Tribal Artisanal Treasures | Connecting Tradition with the World
+    </footer>
+
+</body>
+</html>

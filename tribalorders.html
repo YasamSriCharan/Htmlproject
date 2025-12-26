@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Orders | Tribal Artisanal Treasures</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f3efe8;
+      background-image: url('1534340_751.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #333;
+    }
+
+    nav {
+      background-color: #f4e1c1;
+      padding: 12px 20px;
+      margin: 0px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 45px;
+      width: 45px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .logo h2 {
+      margin: 0;
+      color: #4b2e05;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: brown;
+      font-weight: bold;
+    }
+
+    .orders-container {
+      width: 90%;
+      margin: 30px auto;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #5c4033;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table, th, td {
+      border: 1px solid #b88a6d;
+    }
+
+    th {
+      background-color: #e8c9a1;
+      color: #4b2e05;
+      padding: 10px;
+    }
+
+    td {
+      padding: 10px;
+      background-color: #fff;
+    }
+
+    tr:hover td {
+      background-color: #f9e7d3;
+    }
+
+    .status {
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .pending {
+      background-color: #ffe4a3;
+      color: #7b5b00;
+    }
+
+    .shipped {
+      background-color: #c3f3c3;
+      color: #006400;
+    }
+
+    .delivered {
+      background-color: #b7d9ff;
+      color: #003d66;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 200px;
+      background-color: #5c4033;
+      color: white;
+    }
+     title h1
+    {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="Tribal_Artisanal_Treasures.png" alt="Logo">
+      <h2>Tribal Artisanal Treasures</h2>
+    </div>
+    <div class="title">
+      <h1 style="color: #4b2e05; margin: 0;">View Your Orders</h1>
+    </div>
+
+    <div class="nav-links">
+      <a href="tribalmainpage.html">Home</a>
+      <a href="tribalartisans.html">Dashboard</a>
+      <a href="tribalupload.html">Upload Craft</a>
+      <a href="tribalorders.html">Orders</a>
+      <a href="tribalearnings.html">Earnings</a>
+      <a href="tribaleditprofile.html">Profile</a>
+    </div>
+  </nav>
+
+  <div class="orders-container">
+    <h1>Your Recent Orders</h1>
+
+    <table>
+      <tr>
+        <th>Order ID</th>
+        <th>Product</th>
+        <th>Date</th>
+        <th>Amount</th>
+        <th>Status</th>
+      </tr>
+
+      <tr>
+        <td>#10231</td>
+        <td>Handcrafted Bamboo Basket</td>
+        <td>15 Nov 2025</td>
+        <td>₹499</td>
+        <td><span class="status pending">Pending</span></td>
+      </tr>
+
+      <tr>
+        <td>#10218</td>
+        <td>Tribal Wooden Mask</td>
+        <td>13 Nov 2025</td>
+        <td>₹1,299</td>
+        <td><span class="status shipped">Shipped</span></td>
+      </tr>
+
+      <tr>
+        <td>#10195</td>
+        <td>Clay Water Pot</td>
+        <td>10 Nov 2025</td>
+        <td>₹399</td>
+        <td><span class="status delivered">Delivered</span></td>
+      </tr>
+
+      <tr>
+        <td>#10176</td>
+        <td>Porcelain Cup</td>
+        <td>14 Nov 2025</td>
+        <td>₹99</td>
+        <td><span class="status delivered">Delivered</span></td>
+      </tr>
+
+      <tr>
+        <td>#11925</td>
+        <td>Peacock Madhubani Painting</td>
+        <td>12 Nov 2025</td>
+        <td>₹499</td>
+        <td><span class="status shipped">Shipped</span></td>
+      </tr>
+
+       <td>#11795</td>
+        <td>Tribal Rustic Pot Faces</td>
+        <td>12 Nov 2025</td>
+        <td>₹699</td>
+        <td><span class="status pending">Pending</span></td>
+      </tr>
+
+    </table>
+
+  </div>
+
+  <footer>
+    © 2025 Tribal Artisanal Treasures | Empowering Tribal Creators Worldwide
+  </footer>
+
+</body>
+</html>

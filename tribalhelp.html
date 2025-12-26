@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Help & Support | Tribal Artisanal Treasures</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('1534340_751.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      animation: fadeIn 1.2s ease-in-out;
+      color: #333;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    nav {
+      background-color: #f4e1c1;
+      padding: 12px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 45px;
+      width: 45px;
+      margin-right: 10px;
+      border-radius: 50%;
+    }
+
+    .logo h2 {
+      margin: 0;
+      color: #4b2e05;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      color: brown;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin: 40px auto;
+      background: rgba(255,255,255,0.9);
+      padding: 25px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #5c4033;
+      margin-bottom: 25px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section-title {
+      font-weight: bold;
+      color: #4b2e05;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .section-title i {
+      margin-right: 10px;
+      color: brown;
+    }
+
+    .section p {
+      margin: 6px 0;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #c8b6a6;
+      background-color: #fff7ef;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    textarea {
+      height: 100px;
+      resize: none;
+    }
+
+    button {
+      background-color: brown;
+      color: white;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: darkred;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      text-align: center;
+      background-color: #5c4033;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="Tribal_Artisanal_Treasures.png" alt="Logo">
+      <h2>Tribal Artisanal Treasures</h2>
+    </div>
+    <div class="nav-links">
+      <a href="tribalmainpage.html">Home</a>
+      <a href="tribalartisans.html">Dashboard</a>
+      <a href="tribalhelp.html">Help & Support</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Help & Support</h1>
+
+    <div class="section">
+      <div class="section-title">
+        <i class="fas fa-circle-question"></i>
+        Frequently Asked Questions
+      </div>
+      <p>How do I upload a craft?</p>
+      <p>Go to the upload page and fill in the craft details.</p>
+      <p>How do I receive payments?</p>
+      <p>Payments are added directly to your earnings section.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">
+        <i class="fas fa-headset"></i>
+        Contact Support
+      </div>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Describe your issue"></textarea>
+      <button>Submit</button>
+    </div>
+
+    <div class="section">
+      <div class="section-title">
+        <i class="fas fa-phone"></i>
+        Support Details
+      </div>
+      <p>Email: support@tribalartisanal.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Working Hours: 9 AM – 6 PM</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Tribal Artisanal Treasures | Help & Support
+  </footer>
+
+  <script>
+  document.querySelector("button").addEventListener("click", function () {
+    alert("Your request has been submitted successfully!");
+  });
+</script>
+
+
+</body>
+</html>

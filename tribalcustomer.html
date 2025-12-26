@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Dashboard | Tribal Artisanal Treasures</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f3efe8;
+       background-image: url('4328287_1085.jpg'); 
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed; 
+      color: #333;
+    }
+
+    nav {
+      background-color: #f4e1c1;
+      padding: 12px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 45px;
+      width: 45px;
+      margin-right: 10px;
+      border-radius: 50%;
+    }
+
+    .logo h2 {
+      margin: 0;
+      color: #4b2e05;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      color: brown;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #5c4033;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #fff7ef;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      border: 1px solid #e0d2c0;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background-color: #f4e1c1;
+      transform: translateY(-5px);
+    }
+
+    .card i {
+      font-size: 28px;
+      color: brown;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      color: #4b2e05;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .card button {
+      background-color: brown;
+      color: white;
+      padding: 8px 14px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      background-color: darkred;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      text-align: center;
+      background-color: #5c4033;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="Tribal_Artisanal_Treasures.png" alt="Logo">
+      <h2>Tribal Artisanal Treasures</h2>
+    </div>
+    <div class="nav-links">
+      <a href="tribalmainpage.html">Home</a>
+      <a href="tribalcustomer.html">Customer</a>
+      <a href="tribalcustomerhelp.html">Help</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Customer Dashboard</h1>
+
+    <div class="cards">
+      <div class="card">
+        <i class="fas fa-store"></i>
+        <h3>Browse Crafts</h3>
+        <p>Explore unique handmade tribal products.</p>
+        <a href="tribalbrowsecrafts.html"><button>View</button></a>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-shopping-cart"></i>
+        <h3>My Orders</h3>
+        <p>Track your current and past orders.</p>
+        <a href="tribalcustomerorders.html"><button>View</button></a>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-envelope"></i>
+        <h3>Messages</h3>
+        <p>Chat with artisans and support.</p>
+        <a href="tribalcustomermessages.html"><button>Open</button></a>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-bell"></i>
+        <h3>Notifications</h3>
+        <p>View updates about orders and offers.</p>
+        <a href="tribalcustomernotifications.html"><button>View</button></a>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-user"></i>
+        <h3>My Profile</h3>
+        <p>Edit personal and delivery details.</p>
+        <a href="tribalcustomerprofile.html"><button>Edit</button></a>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-headset"></i>
+        <h3>Help & Support</h3>
+        <p>Get assistance for orders and payments.</p>
+        <a href="tribalcustomerhelp.html"><button>Contact</button></a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Tribal Artisanal Treasures | Customer Module
+  </footer>
+
+</body>
+</html>

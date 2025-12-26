@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribal Artisanal Treasures | Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background-image: url('4328287_1085.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            opacity: 0.95;
+            animation: bgFade 2s ease-in-out;
+        }
+        @keyframes bgFade {
+            0% { opacity: 0; transform: scale(1.05); }
+            100% { opacity: 0.95; transform: scale(1); }
+        }
+        .main-container {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+            animation: containerFade 1.5s ease-in-out;
+        }
+        @keyframes containerFade {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        .box {
+            width: 37%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .login {
+            width: 350px;
+            background: moccasin;
+            border-radius: 7%;
+            box-shadow: 0 0 10px lightgrey;
+            padding: 30px;
+            transform: translateY(0);
+            transition: all 0.4s ease;
+        }
+        .login:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        }
+        .logo {
+            display: flex;
+            justify-content: left;
+            width: 100%;
+            height: 60px;
+            animation: floatLogo 3s ease-in-out infinite;
+        }
+
+        @keyframes floatLogo {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        .login h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: maroon;
+        }
+        .login label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            color: maroon;
+        }
+        .login input[type="text"],
+        .login input[type="password"] {
+            width: 350px;
+            padding: 5px;
+            margin-bottom: 15px;
+            border: 1px solid lightgrey;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        .login input[type="text"]:hover,
+        .login input[type="password"]:hover {
+            transform: scale(1.02);
+            border-color: maroon;
+        }
+        .captcha {
+            font-size: 24px;
+            font-weight: bold;
+            color: red;
+            margin-bottom: 10px;
+            user-select: none;
+        }
+        .links {
+            display: flex;
+            justify-content: center;
+        }
+        .links a {
+            text-decoration: none;
+            font-size: 14px;
+            color: blueviolet;
+            transition: all 0.3s ease;
+        }
+        .links a:hover {
+            text-decoration: underline;
+            color: maroon;
+        }
+        .button {
+            text-decoration: none;
+            display: flex;
+            justify-content: center;
+        }
+        button {
+            display: flex;
+            justify-content: center;
+            background-color: maroon;
+            color: bisque;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 17px;
+            width: 300px;
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            transform: scale(1.05);
+            background-color: #7b1113;
+        }
+        .aboutus {
+            display: flex;
+            justify-content: left;
+        }
+        .aboutus a {
+            text-decoration: none;
+            font-size: 14px;
+            color: blueviolet;
+            transition: all 0.3s ease;
+        }
+        .aboutus a:hover {
+            text-decoration: underline;
+            color: maroon;
+        }
+        .image img {
+            width: 102%;
+            height: 99.1vh;
+            object-fit: cover;
+            animation: imageSlide 2s ease-in-out;
+        }
+        @keyframes imageSlide {
+            0% { opacity: 0; transform: translateX(-40px) scale(1.05); }
+            100% { opacity: 1; transform: translateX(0) scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <form action="tribalchoice.html">
+        <div class="main-container">
+            <div class="image">
+                <img src="openart-image_3VT3r113_1762665426085_raw (1).jpg" alt="not found">
+            </div>
+            <div class="box">
+                <div class="login">
+                    <div class="logo">
+                        <img src="Tribal_Artisanal_Treasures.png" alt="not found">
+                    </div>
+                    <h2 style="font-size: 27px;"><b>Tribal Artisanal Treasures<sup style="font-size: 13px;"><b>TM</b></sup></b></h2>
+                    <h2>Login</h2>
+                    <label for="text">Enter Username</label>
+                    <input type="text" placeholder="Hi@123" required><br>
+                    <label for="text">Enter Password</label>
+                    <input type="password" placeholder="********" required><br>
+                    <div class="captcha"><strike>ArQblZ</strike></div>
+                    <input type="text" placeholder="Enter Captcha" required><br>
+                    <input type="checkbox" id="remember">
+                    <label for="remember" style="display:inline;">Remember Me</label><br><br>
+                    <div class="links">
+                        <a href="#">&nbsp;&nbsp;Forgot Password?</a>&nbsp;&nbsp;&nbsp;&nbsp;|
+                        <a href="tribalreg.html">&nbsp;&nbsp;&nbsp;Didnt Register Yet?</a><br><br>
+                    </div><br>
+                    <div class="button">
+                        <a href="tribalmainpage.html" style="text-decoration: none;">
+                            <button>Login</button>
+                        </a>
+                    </div><br><br>
+                    <div class="aboutus">
+                        <footer>
+                            <a href="tribalaboutus.html">More About Us</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                            <a href="tribalpolicy.html">Our Privacy Policy</a>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload Craft | Tribal Artisanal Treasures</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f3efe8;
+      color: #333;
+      background-image: url('1534340_751.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    nav {
+      background-color: #f4e1c1;
+      padding: 12px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 50px;
+      width: 50px;
+      margin-right: 10px;
+      border-radius: 50%;
+    }
+
+    .logo h2 {
+      color: #4b2e05;
+      margin: 0;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      color: brown;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .upload-container {
+      width: 90%;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      text-align: center;
+      color: #5c4033;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-weight: bold;
+      color: #4b2e05;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #c8b6a6;
+      background-color: #fff7ef;
+      font-size: 14px;
+    }
+
+    textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    .publish-btn {
+      width: 100%;
+      background-color: brown;
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .publish-btn:hover {
+      background-color: darkred;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      background-color: #5c4033;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="Tribal_Artisanal_Treasures.png" alt="Logo">
+      <h2>Tribal Artisanal Treasures</h2>
+    </div>
+
+    <h3 style="color:#4b2e05;">Upload Your Crafts</h3>
+
+    <div class="nav-links">
+      <a href="tribalmainpage.html">Home</a>
+      <a href="tribalartisans.html">Dashboard</a>
+      <a href="tribalhelp.html">Help</a>
+    </div>
+  </nav>
+
+  <div class="upload-container">
+    <h1>Upload Your Handmade Craft</h1>
+
+    <div class="form-group">
+      <label>Craft Images</label>
+      <input type="file" multiple>
+    </div>
+
+    <div class="form-group">
+      <label>Craft Title</label>
+      <input type="text" placeholder="Enter craft name">
+    </div>
+
+    <div class="form-group">
+      <label>Price (₹)</label>
+      <input type="number" placeholder="Enter price">
+    </div>
+
+    <div class="form-group">
+      <label>Category</label>
+      <select>
+        <option>Tribal Jewelry</option>
+        <option>Handmade Decor</option>
+        <option>Clay & Pottery</option>
+        <option>Traditional Clothing</option>
+        <option>Wooden Crafts</option>
+        <option>Unique Utensils</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Description</label>
+      <textarea placeholder="Describe the story and process behind your craft..."></textarea>
+    </div>
+
+    <button class="publish-btn">Publish Craft</button>
+  </div>
+
+  <footer>
+    © 2025 Tribal Artisanal Treasures | Empowering Tribal Creators Worldwide
+  </footer>
+
+  <script>
+    document.querySelector(".publish-btn").addEventListener("click", function () {
+      alert("Craft Uploaded Successfully!");
+    });
+  </script>
+
+</body>
+</html>

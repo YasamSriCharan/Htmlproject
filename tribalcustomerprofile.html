@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Profile | Tribal Artisanal Treasures</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('4328287_1085.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      animation: fadeIn 1.2s ease-in-out;
+      color: #333;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    nav {
+      background-color: #f4e1c1;
+      padding: 12px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 45px;
+      width: 45px;
+      margin-right: 10px;
+      border-radius: 50%;
+    }
+
+    .logo h2 {
+      margin: 0;
+      color: #4b2e05;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      color: brown;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255,255,255,0.9);
+      padding: 25px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #5c4033;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #4b2e05;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #c8b6a6;
+      background-color: #fff7ef;
+      font-size: 14px;
+    }
+
+    textarea {
+      height: 80px;
+      resize: none;
+    }
+
+    button {
+      width: 100%;
+      background-color: brown;
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: darkred;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      text-align: center;
+      background-color: #5c4033;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">
+      <img src="Tribal_Artisanal_Treasures.png">
+      <h2>Tribal Artisanal Treasures</h2>
+    </div>
+    <div class="nav-links">
+      <a href="tribalmainpage.html">Home</a>
+      <a href="tribalcustomer.html">Customer</a>
+      <a href="tribalcustomerprofile.html">My Profile</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>My Profile</h1>
+
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" value="Rahul Sharma">
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" value="rahul@email.com">
+    </div>
+
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="text" value="+91 9876543210">
+    </div>
+
+    <div class="form-group">
+      <label>Delivery Address</label>
+      <textarea>Hyderabad, Telangana, India</textarea>
+    </div>
+
+    <button>Save Changes</button>
+  </div>
+
+  <footer>
+    © 2025 Tribal Artisanal Treasures | Customer Profile
+  </footer>
+
+  <script>
+  document.querySelector("button").addEventListener("click", function () {
+    alert("Profile updated successfully!");
+  });
+</script>
+
+
+</body>
+</html>

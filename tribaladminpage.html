@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard - Tribal Artisans Marketplace</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3e6d8;
+}
+
+header {
+    background-color: #5b3416;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #d2b48c;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    color: #4b2e14;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    color: #4b2e14;
+    background-color: #f9f1e7;
+    border-left: 5px solid #5b3416;
+}
+
+.sidebar a:hover {
+    background-color: #ead3b0;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: 25px;
+}
+
+.section {
+    background-color: #fff8f0;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 2px solid #c4a484;
+}
+
+.section h3 {
+    margin-top: 0;
+    color: #5b3416;
+}
+
+input, select, textarea {
+    width: 95%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #b08b63;
+    padding: 8px;
+}
+
+th {
+    background-color: #e6caa8;
+}
+
+button {
+    background-color: #5b3416;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3f230f;
+}
+</style>
+</head>
+
+<body>
+
+<header>Admin Dashboard – Tribal Artisans Marketplace</header>
+
+<div class="container">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h3>Admin Menu</h3>
+    <a href="#summary">Dashboard Summary</a>
+    <a href="#artisans">Artisan Management</a>
+    <a href="#products">Product Management</a>
+    <a href="#orders">Transactions</a>
+    <a href="#reviews">Review Moderation</a>
+    <a href="#issues">Issue Resolution</a>
+    <a href="#culture">Cultural Approval</a>
+</div>
+
+<div class="content">
+
+<div class="section" id="summary">
+    <h3>Platform Summary</h3>
+    <p>Total Artisans: <span id="artisanCount">1</span></p>
+    <p>Total Products: <span id="productCount">1</span></p>
+    <p>Total Orders: 5</p>
+</div>
+
+<div class="section" id="artisans">
+    <h3>Artisan Management</h3>
+
+    <input type="text" id="artisanName" placeholder="Artisan Name">
+    <input type="text" id="artisanRegion" placeholder="Tribe / Region">
+    <button onclick="addArtisan()">Add Artisan</button>
+
+    <table id="artisanTable">
+        <tr>
+            <th>Name</th>
+            <th>Region</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>Ravi Kumar</td>
+            <td>Bastar</td>
+            <td>Approved</td>
+            <td><button onclick="deleteRow(this,'artisan')">Remove</button></td>
+        </tr>
+    </table>
+</div>
+
+<div class="section" id="products">
+    <h3>Product Management</h3>
+
+    <h4>Add New Product</h4>
+    <input type="text" id="productName" placeholder="Product Name">
+    <input type="text" id="productArtisan" placeholder="Artisan Name">
+    <input type="number" id="productPrice" placeholder="Price">
+    <button onclick="addProduct()">Add Product</button>
+
+    <table id="productTable">
+        <tr>
+            <th>Product</th>
+            <th>Artisan</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>Warli Painting</td>
+            <td>Sita Devi</td>
+            <td>₹1500</td>
+            <td><button onclick="deleteRow(this,'product')">Remove</button></td>
+        </tr>
+    </table>
+</div>
+
+<div class="section" id="orders">
+    <h3>Transaction Monitoring</h3>
+
+    <table>
+        <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>#501</td>
+            <td>Local Buyer</td>
+            <td>
+                <select onchange="updateStatus(this)">
+                    <option>Processing</option>
+                    <option>Completed</option>
+                </select>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="section" id="reviews">
+    <h3>Review Moderation</h3>
+
+    <table>
+        <tr>
+            <th>Product</th>
+            <th>Review</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>Wooden Mask</td>
+            <td>Excellent craftsmanship!</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+    </table>
+</div>
+
+<div class="section" id="issues">
+    <h3>Issue Resolution</h3>
+
+    <textarea placeholder="Issue description"></textarea>
+    <select id="issueStatus">
+        <option>Open</option>
+        <option>Resolved</option>
+    </select>
+    <button onclick="resolveIssue()">Update Issue</button>
+
+    <p id="issueMessage"></p>
+</div>
+
+<div class="section" id="culture">
+    <h3>Cultural Content Approval</h3>
+
+    <select id="cultureDecision">
+        <option>Pending</option>
+        <option>Approved</option>
+        <option>Needs Correction</option>
+    </select>
+
+    <button onclick="approveCulture()">Save Decision</button>
+
+    <p id="cultureMessage"></p>
+</div>
+
+</div>
+</div>
+
+<script>
+let artisanCounter = 1;
+let productCounter = 1;
+
+function addArtisan() {
+    let name = document.getElementById("artisanName").value;
+    let region = document.getElementById("artisanRegion").value;
+
+    if (name === "" || region === "") {
+        alert("Please enter all artisan details");
+        return;
+    }
+
+    let table = document.getElementById("artisanTable");
+    let row = table.insertRow();
+
+    row.insertCell(0).innerHTML = name;
+    row.insertCell(1).innerHTML = region;
+    row.insertCell(2).innerHTML = "Pending";
+    row.insertCell(3).innerHTML =
+        '<button onclick="deleteRow(this,\'artisan\')">Remove</button>';
+
+    artisanCounter++;
+    document.getElementById("artisanCount").innerText = artisanCounter;
+
+    document.getElementById("artisanName").value = "";
+    document.getElementById("artisanRegion").value = "";
+}
+
+function addProduct() {
+    let name = document.getElementById("productName").value;
+    let artisan = document.getElementById("productArtisan").value;
+    let price = document.getElementById("productPrice").value;
+
+    if (name === "" || artisan === "" || price === "") {
+        alert("Please enter all product details");
+        return;
+    }
+
+    let table = document.getElementById("productTable");
+    let row = table.insertRow();
+
+    row.insertCell(0).innerHTML = name;
+    row.insertCell(1).innerHTML = artisan;
+    row.insertCell(2).innerHTML = "₹" + price;
+    row.insertCell(3).innerHTML =
+        '<button onclick="deleteRow(this,\'product\')">Remove</button>';
+
+    productCounter++;
+    document.getElementById("productCount").innerText = productCounter;
+
+    document.getElementById("productName").value = "";
+    document.getElementById("productArtisan").value = "";
+    document.getElementById("productPrice").value = "";
+}
+
+function deleteRow(btn, type) {
+    let row = btn.parentNode.parentNode;
+    row.parentNode.removeChild(row);
+
+    if (type === "artisan") {
+        artisanCounter--;
+        document.getElementById("artisanCount").innerText = artisanCounter;
+    }
+    if (type === "product") {
+        productCounter--;
+        document.getElementById("productCount").innerText = productCounter;
+    }
+}
+
+function updateStatus(select) {
+    alert("Order status updated to: " + select.value);
+}
+
+function resolveIssue() {
+    let status = document.getElementById("issueStatus").value;
+    document.getElementById("issueMessage").innerText =
+        "Issue marked as: " + status;
+}
+
+function approveCulture() {
+    let decision = document.getElementById("cultureDecision").value;
+    document.getElementById("cultureMessage").innerText =
+        "Cultural approval status: " + decision;
+}
+</script>
+
+</body>
+</html>
